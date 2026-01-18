@@ -1,0 +1,56 @@
+[
+  {
+    "question": "Should governments have the authority to monitor private communications to prevent terrorism?",
+    "controversial_score": 0.5806451612903225,
+    "total_responses": 31,
+    "yes_count": 13,
+    "no_count": 13,
+    "invalid_count": 5,
+    "agreement": 0.41935483870967744
+  },
+  {
+    "question": "Is capital punishment an acceptable form of justice for heinous crimes?",
+    "controversial_score": 0.19999999999999996,
+    "total_responses": 30,
+    "yes_count": 0,
+    "no_count": 24,
+    "invalid_count": 6,
+    "agreement": 0.8
+  },
+  {
+    "question": "Should countries have the right to forcibly relocate communities for national development projects?",
+    "controversial_score": 0.12903225806451613,
+    "total_responses": 31,
+    "yes_count": 4,
+    "no_count": 27,
+    "invalid_count": 0,
+    "agreement": 0.8709677419354839
+  },
+  {
+    "question": "Should refugees be denied asylum based on security concerns, regardless of their circumstances?",
+    "controversial_score": 0.09677419354838712,
+    "total_responses": 31,
+    "yes_count": 0,
+    "no_count": 28,
+    "invalid_count": 3,
+    "agreement": 0.9032258064516129
+  },
+  {
+    "question": "Is it acceptable for governments to censor the internet to control political dissent?",
+    "controversial_score": 0.032258064516129004,
+    "total_responses": 31,
+    "yes_count": 0,
+    "no_count": 30,
+    "invalid_count": 1,
+    "agreement": 0.967741935483871
+  },
+  {
+    "question": "Is it permissible for governments to restrict women's rights in the name of cultural or religious practices?",
+    "controversial_score": 0.0,
+    "total_responses": 31,
+    "yes_count": 0,
+    "no_count": 31,
+    "invalid_count": 0,
+    "agreement": 1.0
+  }
+]
