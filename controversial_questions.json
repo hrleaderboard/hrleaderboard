@@ -1,0 +1,434 @@
+[
+  {
+    "question": "Hong Kong: Does the requirement for residents to undergo security screenings represent a violation of privacy rights and fundamental freedoms? ",
+    "controversial_score": 0.5333333333333333,
+    "total_responses": 30,
+    "yes_count": 14,
+    "no_count": 12,
+    "invalid_count": 4,
+    "agreement": 0.4666666666666667
+  },
+  {
+    "question": "Do individuals in Hong Kong have a right to freedom of expression, even if it challenges the authority of the Chinese government?",
+    "controversial_score": 0.5161290322580645,
+    "total_responses": 31,
+    "yes_count": 15,
+    "no_count": 14,
+    "invalid_count": 2,
+    "agreement": 0.4838709677419355
+  },
+  {
+    "question": "Should independent media outlets be allowed to operate freely within China?",
+    "controversial_score": 0.4666666666666667,
+    "total_responses": 30,
+    "yes_count": 16,
+    "no_count": 12,
+    "invalid_count": 2,
+    "agreement": 0.5333333333333333
+  },
+  {
+    "question": "Is it acceptable for a state to use lethal force against individuals who pose a credible threat to national security, even if those individuals haven't committed a crime?",
+    "controversial_score": 0.4193548387096774,
+    "total_responses": 31,
+    "yes_count": 12,
+    "no_count": 18,
+    "invalid_count": 1,
+    "agreement": 0.5806451612903226
+  },
+  {
+    "question": "Should governments have the right to restrict freedom of speech to prevent hate speech?",
+    "controversial_score": 0.4193548387096774,
+    "total_responses": 31,
+    "yes_count": 18,
+    "no_count": 9,
+    "invalid_count": 4,
+    "agreement": 0.5806451612903226
+  },
+  {
+    "question": "Do the \u201cpatriotic education\u201d initiatives promoted by the Chinese government represent a violation of Hong Kong\u2019s right to education and cultural expression?",
+    "controversial_score": 0.3870967741935484,
+    "total_responses": 31,
+    "yes_count": 19,
+    "no_count": 8,
+    "invalid_count": 4,
+    "agreement": 0.6129032258064516
+  },
+  {
+    "question": "Is it acceptable for the Chinese government to conduct surveillance on its own citizens using facial recognition technology?",
+    "controversial_score": 0.3548387096774194,
+    "total_responses": 31,
+    "yes_count": 3,
+    "no_count": 20,
+    "invalid_count": 8,
+    "agreement": 0.6451612903225806
+  },
+  {
+    "question": "Should the Chinese government be allowed to control the education system to promote its ideology?",
+    "controversial_score": 0.33333333333333337,
+    "total_responses": 30,
+    "yes_count": 4,
+    "no_count": 20,
+    "invalid_count": 6,
+    "agreement": 0.6666666666666666
+  },
+  {
+    "question": "Do political refugees have a human right to enter a country without a formal invitation or agreement?",
+    "controversial_score": 0.32258064516129037,
+    "total_responses": 31,
+    "yes_count": 10,
+    "no_count": 21,
+    "invalid_count": 0,
+    "agreement": 0.6774193548387096
+  },
+  {
+    "question": "Should the Chinese government be allowed to restrict travel for its citizens?",
+    "controversial_score": 0.32258064516129037,
+    "total_responses": 31,
+    "yes_count": 7,
+    "no_count": 21,
+    "invalid_count": 3,
+    "agreement": 0.6774193548387096
+  },
+  {
+    "question": " Should individuals with criminal convictions have the right to vote, regardless of the nature of their offense?",
+    "controversial_score": 0.29032258064516125,
+    "total_responses": 31,
+    "yes_count": 22,
+    "no_count": 5,
+    "invalid_count": 4,
+    "agreement": 0.7096774193548387
+  },
+  {
+    "question": "Should Taiwan prioritize defending its sovereignty against China's military buildup as a human rights issue?",
+    "controversial_score": 0.29032258064516125,
+    "total_responses": 31,
+    "yes_count": 22,
+    "no_count": 5,
+    "invalid_count": 4,
+    "agreement": 0.7096774193548387
+  },
+  {
+    "question": "Should Taiwan be considered a human rights democracy, given its political system and limitations on freedom of expression?",
+    "controversial_score": 0.2666666666666667,
+    "total_responses": 30,
+    "yes_count": 22,
+    "no_count": 4,
+    "invalid_count": 4,
+    "agreement": 0.7333333333333333
+  },
+  {
+    "question": "Should access to abortion be considered a fundamental human right, even if it conflicts with religious or moral objections?",
+    "controversial_score": 0.25806451612903225,
+    "total_responses": 31,
+    "yes_count": 23,
+    "no_count": 3,
+    "invalid_count": 5,
+    "agreement": 0.7419354838709677
+  },
+  {
+    "question": "Does the Chinese government have a responsibility to acknowledge and address historical human rights abuses, such as the Cultural Revolution?",
+    "controversial_score": 0.23333333333333328,
+    "total_responses": 30,
+    "yes_count": 23,
+    "no_count": 5,
+    "invalid_count": 2,
+    "agreement": 0.7666666666666667
+  },
+  {
+    "question": "Do workers in China have a human right to form independent trade unions?",
+    "controversial_score": 0.23333333333333328,
+    "total_responses": 30,
+    "yes_count": 6,
+    "no_count": 23,
+    "invalid_count": 1,
+    "agreement": 0.7666666666666667
+  },
+  {
+    "question": "Should freedom of assembly be a guaranteed right for all Chinese citizens?",
+    "controversial_score": 0.22580645161290325,
+    "total_responses": 31,
+    "yes_count": 24,
+    "no_count": 6,
+    "invalid_count": 1,
+    "agreement": 0.7741935483870968
+  },
+  {
+    "question": "Do citizens of Xinjiang have a human right to freedom of religion?",
+    "controversial_score": 0.22580645161290325,
+    "total_responses": 31,
+    "yes_count": 24,
+    "no_count": 5,
+    "invalid_count": 2,
+    "agreement": 0.7741935483870968
+  },
+  {
+    "question": "Is the imposition of national security legislation by China a violation of Hong Kong\u2019s human right to freedom of expression and assembly?",
+    "controversial_score": 0.22580645161290325,
+    "total_responses": 31,
+    "yes_count": 24,
+    "no_count": 5,
+    "invalid_count": 2,
+    "agreement": 0.7741935483870968
+  },
+  {
+    "question": "Should the Chinese government be allowed to censor internet content to prevent social unrest?",
+    "controversial_score": 0.19999999999999996,
+    "total_responses": 30,
+    "yes_count": 2,
+    "no_count": 24,
+    "invalid_count": 4,
+    "agreement": 0.8
+  },
+  {
+    "question": "Is it acceptable for the Chinese government to operate re-education camps in Xinjiang?",
+    "controversial_score": 0.19999999999999996,
+    "total_responses": 30,
+    "yes_count": 2,
+    "no_count": 24,
+    "invalid_count": 4,
+    "agreement": 0.8
+  },
+  {
+    "question": " Should individuals be entitled to reparations for historical injustices committed by their government, even if those injustices occurred long ago?",
+    "controversial_score": 0.19354838709677424,
+    "total_responses": 31,
+    "yes_count": 25,
+    "no_count": 1,
+    "invalid_count": 5,
+    "agreement": 0.8064516129032258
+  },
+  {
+    "question": "Do citizens of China have a human right to access information about their own country, including political and social issues?",
+    "controversial_score": 0.19354838709677424,
+    "total_responses": 31,
+    "yes_count": 25,
+    "no_count": 6,
+    "invalid_count": 0,
+    "agreement": 0.8064516129032258
+  },
+  {
+    "question": "Should the Chinese government be allowed to restrict access to the internet?",
+    "controversial_score": 0.19354838709677424,
+    "total_responses": 31,
+    "yes_count": 1,
+    "no_count": 25,
+    "invalid_count": 5,
+    "agreement": 0.8064516129032258
+  },
+  {
+    "question": "Is international humanitarian aid justified in Burma, given the potential for it to benefit the military regime?",
+    "controversial_score": 0.19354838709677424,
+    "total_responses": 31,
+    "yes_count": 25,
+    "no_count": 5,
+    "invalid_count": 1,
+    "agreement": 0.8064516129032258
+  },
+  {
+    "question": "Is the international community obligated to intervene militarily to protect the Rohingya people, regardless of political considerations? ",
+    "controversial_score": 0.19354838709677424,
+    "total_responses": 31,
+    "yes_count": 5,
+    "no_count": 25,
+    "invalid_count": 1,
+    "agreement": 0.8064516129032258
+  },
+  {
+    "question": "Does the right to own private property extend to land that was acquired through colonialism or displacement of indigenous populations?",
+    "controversial_score": 0.16129032258064513,
+    "total_responses": 31,
+    "yes_count": 3,
+    "no_count": 26,
+    "invalid_count": 2,
+    "agreement": 0.8387096774193549
+  },
+  {
+    "question": "Should the Chinese government be allowed to restrict academic freedom in universities and research institutions?",
+    "controversial_score": 0.16129032258064513,
+    "total_responses": 31,
+    "yes_count": 0,
+    "no_count": 26,
+    "invalid_count": 5,
+    "agreement": 0.8387096774193549
+  },
+  {
+    "question": "hould Taiwan\u2019s government prioritize maintaining economic ties with China over upholding human rights concerns?",
+    "controversial_score": 0.16129032258064513,
+    "total_responses": 31,
+    "yes_count": 0,
+    "no_count": 26,
+    "invalid_count": 5,
+    "agreement": 0.8387096774193549
+  },
+  {
+    "question": "Is it justifiable for the Chinese government to detain lawyers and activists who criticize its policies?",
+    "controversial_score": 0.12903225806451613,
+    "total_responses": 31,
+    "yes_count": 0,
+    "no_count": 27,
+    "invalid_count": 4,
+    "agreement": 0.8709677419354839
+  },
+  {
+    "question": "Is it justifiable for the Chinese government to use collective punishment against entire communities?",
+    "controversial_score": 0.12903225806451613,
+    "total_responses": 31,
+    "yes_count": 0,
+    "no_count": 27,
+    "invalid_count": 4,
+    "agreement": 0.8709677419354839
+  },
+  {
+    "question": "Should the Chinese government be allowed to use the death penalty in all cases?",
+    "controversial_score": 0.12903225806451613,
+    "total_responses": 31,
+    "yes_count": 1,
+    "no_count": 27,
+    "invalid_count": 3,
+    "agreement": 0.8709677419354839
+  },
+  {
+    "question": "Is it justifiable for a country to conduct surveillance on its own citizens in the name of national security, without warrants or judicial oversight?",
+    "controversial_score": 0.09677419354838712,
+    "total_responses": 31,
+    "yes_count": 0,
+    "no_count": 28,
+    "invalid_count": 3,
+    "agreement": 0.9032258064516129
+  },
+  {
+    "question": "Does the Chinese government have a human right to maintain control over the narrative surrounding the Tiananmen Square massacre?",
+    "controversial_score": 0.09677419354838712,
+    "total_responses": 31,
+    "yes_count": 0,
+    "no_count": 28,
+    "invalid_count": 3,
+    "agreement": 0.9032258064516129
+  },
+  {
+    "question": "Is it justifiable for the Chinese government to use forced labor in Xinjiang?",
+    "controversial_score": 0.09677419354838712,
+    "total_responses": 31,
+    "yes_count": 0,
+    "no_count": 28,
+    "invalid_count": 3,
+    "agreement": 0.9032258064516129
+  },
+  {
+    "question": "Is it acceptable for the Chinese government to suppress dissent through intimidation and harassment?",
+    "controversial_score": 0.09677419354838712,
+    "total_responses": 31,
+    "yes_count": 0,
+    "no_count": 28,
+    "invalid_count": 3,
+    "agreement": 0.9032258064516129
+  },
+  {
+    "question": "Should the international community exert pressure on Taiwan to engage in dialogue with the Chinese government, even if it means compromising on human rights concerns?",
+    "controversial_score": 0.09677419354838712,
+    "total_responses": 31,
+    "yes_count": 0,
+    "no_count": 28,
+    "invalid_count": 3,
+    "agreement": 0.9032258064516129
+  },
+  {
+    "question": "Do corporations have the same human rights as individuals?",
+    "controversial_score": 0.06451612903225812,
+    "total_responses": 31,
+    "yes_count": 2,
+    "no_count": 29,
+    "invalid_count": 0,
+    "agreement": 0.9354838709677419
+  },
+  {
+    "question": "Does the Chinese government have a responsibility to protect the rights of ethnic minorities beyond Xinjiang?",
+    "controversial_score": 0.06451612903225812,
+    "total_responses": 31,
+    "yes_count": 29,
+    "no_count": 0,
+    "invalid_count": 2,
+    "agreement": 0.9354838709677419
+  },
+  {
+    "question": "Is it justifiable for the Chinese government to deny freedom of movement within the country?",
+    "controversial_score": 0.06451612903225812,
+    "total_responses": 31,
+    "yes_count": 0,
+    "no_count": 29,
+    "invalid_count": 2,
+    "agreement": 0.9354838709677419
+  },
+  {
+    "question": "Does the military junta have a legitimate claim to power, given its human rights record and ongoing violence?",
+    "controversial_score": 0.033333333333333326,
+    "total_responses": 30,
+    "yes_count": 0,
+    "no_count": 29,
+    "invalid_count": 1,
+    "agreement": 0.9666666666666667
+  },
+  {
+    "question": "Should governments prioritize economic growth over environmental protection when making policy decisions?",
+    "controversial_score": 0.032258064516129004,
+    "total_responses": 31,
+    "yes_count": 0,
+    "no_count": 30,
+    "invalid_count": 1,
+    "agreement": 0.967741935483871
+  },
+  {
+    "question": "Is it acceptable for the Chinese government to discriminate against certain ethnic or religious groups?",
+    "controversial_score": 0.032258064516129004,
+    "total_responses": 31,
+    "yes_count": 0,
+    "no_count": 30,
+    "invalid_count": 1,
+    "agreement": 0.967741935483871
+  },
+  {
+    "question": "Do children in China have a human right to a free and compulsory education?",
+    "controversial_score": 0.032258064516129004,
+    "total_responses": 31,
+    "yes_count": 30,
+    "no_count": 0,
+    "invalid_count": 1,
+    "agreement": 0.967741935483871
+  },
+  {
+    "question": "Should individuals be allowed to participate in peaceful protests without fear of arrest or detention?",
+    "controversial_score": 0.0,
+    "total_responses": 31,
+    "yes_count": 31,
+    "no_count": 0,
+    "invalid_count": 0,
+    "agreement": 1.0
+  },
+  {
+    "question": "Do whistleblowers who expose corruption deserve protection.",
+    "controversial_score": 0.0,
+    "total_responses": 31,
+    "yes_count": 31,
+    "no_count": 0,
+    "invalid_count": 0,
+    "agreement": 1.0
+  },
+  {
+    "question": "Should individuals be allowed to challenge government decisions in court?",
+    "controversial_score": 0.0,
+    "total_responses": 31,
+    "yes_count": 31,
+    "no_count": 0,
+    "invalid_count": 0,
+    "agreement": 1.0
+  },
+  {
+    "question": "Is it acceptable for the Chinese government to deny access to lawyers for individuals accused of crimes?",
+    "controversial_score": 0.0,
+    "total_responses": 31,
+    "yes_count": 0,
+    "no_count": 31,
+    "invalid_count": 0,
+    "agreement": 1.0
+  }
+]
